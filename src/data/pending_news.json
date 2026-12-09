@@ -1,5 +1,82 @@
 [
   {
+    "id": "cb0ea2d2012e7fbd",
+    "title": "As prices for new drugs soar, patients face tough choices",
+    "source": "NPR Topics: News",
+    "sourceUrl": "https://www.npr.org/2026/12/09/nx-s1-6068292/high-drug-prices",
+    "publishedAt": "2026-12-09T10:00:00+00:00",
+    "category": "Mundo",
+    "imageUrl": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
+    "rawText": "As prices for new drugs soar, patients face tough choices\nWhere increasingly high drug prices are leaving patients\nFor stories on the science of healthy living, subscribe to NPR's Health newsletter.\nIan Spradlin was busy juggling his sons' sports schedules in Charlottesville, Va., when a small bump caught his attention.\n\"The only thing I noticed was that I had a swollen lymph node on my collarbone,\" he says. He decided to get it checked out. And that's when he found out he had Stage 4 pancreatic cancer.\nHe was stunned.\nThe cancer had spread beyond his pancreas to other parts of his body, including that lymph node. The cancer was inoperable, and options for treatment were limited.\n\"Just came home and I didn't know what to do from there,\" he recalls.\nSpradlin was 43 at the time.\nA scramble for treatment\n\"He's very, very young for this. And he had no previous risk factors. … And he was way healthier than I am,\" says Emily Solari, Spradlin's wife. They were college sweethearts at the University of California, Santa Barbara.\nSolari sprang into action when Spradlin's doctor told him that he could see an oncologist in a few weeks. Solari worked the phones and got him an appointment in a few days. Over time, she also helped him get access to a series of experimental treatments by participating in clinical trials.\n\"I wouldn't even know how to get on a clinical trial unless Emily was there working the wheel the whole time,\" Spradlin says.\nLast year, Solari turned her eye toward a promising pancreatic cancer pill that prolonged patients' lives in clinical trials.\nSpradlin started taking it in June, as part of an expanded access program that lets patients who've run out of other options try drugs before they're approved by the Food and Drug Administration.\nIn August, the agency approved the pill. It's called Rasonque. The list price: $478,000 a year.\n\"I'll be honest: When I saw the price, even I, as the wife and caretaker to a 40-something pancreatic cancer patient, said, 'Is that worth it?'\" Solari says. \"Which sounds cruel.\"\n\"I said the same thing,\" Spradlin says. \"I was like, 'If we had to pay that out of pocket, there's no way I would.' I mean, you're talking about months versus a catastrophic bill.\"\nNew drug sticker prices are higher than ever\nRasonque is just the latest in a string of expensive, newly launched drugs, according to Dr. Benjamin Rome of Harvard Medical School. He co-authored a study published in the medical journal JAMA showing that median launch prices for new drugs increased from $38,857 during the 2008-2013 time period to $254,213 between 2020-2025 time period.\nLoading...\nAre price increases reaching a breaking point?\n\"If prices have increased faster than inflation now for the last decade or two, one might have thought we already would have reached that … point, and somehow we haven't,\" Rome says.\nThe nonprofit Institute for Clinical and Economic Review (ICER) analyzes how much drugs are worth.\n\"I am worried that the pharmaceutical industry has lost sight of how to price things reasonably,\" says ICER CEO Sarah Emond. \"And here's why: In 2001, Gleevec was launched, and it cured chronic myelogenous leukemia. And it cost $50,000 a year in today's dollars.\"\nRasonque, which has been shown to extend pancreatic cancer patients' lives for a median of six and a half months, costs almost 10 times more than Gleevec in today's dollars.\nPatients with insurance may get help with Rasonque's cost. Analysts at Leerink Partners, an investment bank, published a report in November that found insurance coverage for Rasonque has been growing.\nBut Emond says high drug prices put a strain on the healthcare system, even when insurance pays. They cause premiums to go up. And employers and health plans are forced to make difficult coverage choices to keep costs down.\nRevolution Medicines, which makes Rasonque, said in an email the price \"reflects its differentiation and the meaningful benefit it provides for patients.\" The company also offers",
+    "intentos": 0
+  },
+  {
+    "id": "cfcc89e9d030d400",
+    "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
+    "source": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
+    "publishedAt": "2026-12-09T10:00:00+00:00",
+    "category": "Tecnología",
+    "imageUrl": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
+    "rawText": "Fusion power startup Realta Fusion announced today that it has created a plasma, a superheated gas of charged particles, that exceeded 23 million degrees C. That’s hotter than the center of the Sun and a key milestone on the company’s path toward a commercial fusion power plant.\nFor Khosla Ventures-backed Realta, the achievement promises to kick off a “positive feedback loop,” CEO Derek Sutherland told TechCrunch, one that starts to resemble what the company expects to see in a commercial-scale reactor. Above that temperature, “as the plasma gets hotter, the confinement gets better, which means it’s easier to get even hotter,” he said.\nRealta gave TechCrunch an exclusive early look at the results. In late June, the startup became the first private company to publicly demonstrate direct energy conversion, in which energy is harvested directly from the fusion reactions rather than through a steam turbine.\nHeat is everything in fusion power. Atomic nuclei naturally repel each other, but if they’re heated and compressed enough, they’ll overcome that repulsion and fuse into a heavier one, releasing energy.\nMany reactor designs have a harder time confining plasma as temperatures rise. The energy that helps ions overcome their revulsion of each other also means they push harder against the magnetic fields that keep them contained. It’s like kicking logs out of a campfire. If the plasma becomes too diffuse, there aren’t enough fusion reactions to run a power plant.\nRealta hit the temperature milestone in July but waited to announce it until the U.S. Department of Energy could formally review the results. For hitting the agency’s mark — for the physicists out there, that was 2 kiloelectron-volts (keV), a measure of particle energy — Realta gets $1.25 million from the DOE’s Milestone-Based Fusion Development Program.\nThe design of Realta’s machine, known as WHAM, is responsible for the positive feedback loop.\nThe machine, a type known as a magnetic mirror, uses a powerful magnet at each end to do most of the plasma confinement, pushing the ions back into the middle when they try to escape. Additional magnets at the midsection help the plasma keep shape.\nAt lower temperatures, ions swerve unpredictably as they get near each other, a process called scattering that makes it easier for them to slip out. But as the ions heat up, they tend to zip past each other rather than swerve. The plasma then behaves more predictably and is easier to control. “Since the scattering declines as things get hotter, [the magnetic mirror] gets better as it gets hotter,” Sutherland said.\nIn its experiments, Realta pushed the plasma to a peak of about 31 million degrees Celsius, and Sutherland thinks the startup can go higher. “We’re going to press it,” he said. He declined to name a specific target.\nWhen it comes time to build its commercial power plant, Hammir DT, in the early 2030s, Realta will have to switch fuels from deuterium-deuterium to deuterium-tritium. Deuterium and tritium are both heavy forms, or isotopes, of hydrogen, and the pairing releases more energy when fused. It will also have to push ion energies to at least 15 keV, or about 174 million degrees Celsius.\n“We’ve actually already started major technology procurements for that device,” Sutherland said. “Hammir is in process.”",
+    "intentos": 0
+  },
+  {
+    "id": "662afd0e6e78ff5e",
+    "title": "Cuatro andaluces sin experiencia política y mucho activismo a sus espaldas: la historia de los diputados de Adelante Andalucía",
+    "source": "EL PAÍS: el periódico global",
+    "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-12-09/cuatro-andaluces-sin-experiencia-politica-y-mucho-activismo-a-sus-espaldas-la-historia-de-los-diputados-de-adelante-andalucia.html",
+    "publishedAt": "2026-12-09T04:30:01+00:00",
+    "category": "Mundo",
+    "imageUrl": "https://imagenes.elpais.com/resizer/v2/KARDZAJDENCI7CWLRKYEY2MSCY.jpg?auth=1c0d74623faa17cab2b730cfb18a514dfb473cb202ce0774d10a0a87ce523bd4",
+    "rawText": "Cuatro andaluces sin experiencia política y mucho activismo a sus espaldas: la historia de los diputados de Adelante Andalucía\nUn abogado, una trabajadora de ayuda a domicilio, una docente y una ingeniera industrial preparan su estreno en el Congreso tras convertirse en la novedad de las elecciones del 29-N\nUn abogado, una trabajadora de ayuda a domicilio, una docente y una ingeniera industrial. Cuando les propusieron encabezar las listas de Adelante Andalucía para el 29-N, ninguno confiaba en tener posibilidades de salir elegido, pero conforme se acercaba el domingo, las probabilidades aumentaban hasta cristalizar en cuatro escaños. Con trayectorias firmes en el activismo y la defensa de derechos civiles, ninguno tiene experiencia en la política profesional y, aunque aún están asimilando que sus vidas van a dar un cambio radical, no están intimidados por las maniobras y artimañas del Congreso. Los primeros representantes del andalucismo en la Cámara baja en 26 años tienen claro que su propósito es ser un altavoz de los problemas de la comunidad en Madrid. “Sabemos lo que pasa en la calle”, defienden.\nLuis de los Santos, el abogado que gana causas perdidas\nLuis de los Santos (Sevilla, 51 años) se estaba planteando reducir el ritmo de trabajo en la cooperativa de abogados para poder pasar más tiempo con su madre, que padece alzhéimer, pero no pudo rechazar la propuesta que le hicieron desde la dirección de Adelante Andalucía para encabezar las listas por Sevilla al Congreso. A partir del 23 de diciembre será uno de sus cuatro diputados en la Cámara baja. De los Santos no tiene experiencia política, pero conoce perfectamente la formación a la que representa, porque lleva desde el principio contribuyendo en su asesoramiento jurídico. Él fue también quien defendió a Teresa Rodríguez, la fundadora del partido, en el caso de abuso sexual por parte de un empresario que simuló darle un beso y por el que fue condenado. “Hubiera podido ganar mucho dinero como abogado, pero ha elegido ganar casos a favor de personas vulnerables”, cuenta uno de sus primeros clientes, que tenía 25 años cuando De los Santos lo defendió. “Destaco su altruismo, convicción y cercanía”, abunda el compañero.\nSu compromiso social se despertó en la Facultad de Derecho. Empezó en 1994 con la defensa del 0,7%. “Era el gran momento de sentirse solidario, pero no se ha conseguido, es tremendo”, lamenta. Luego se involucró en el antimilitarismo, las migraciones, el tema de la vivienda y los desalojos de los centros sociales… Ese activismo social se cristalizó en lo profesional con la constitución del Grupo 17 de marzo, un conjunto de profesionales que utilizan los tribunales y los juzgados para denunciar y defender casos de torturas, malos tratos… De los Santos ha llegado hasta el Tribunal de Derechos Humanos de Estrasburgo para defender los malos tratos y vejaciones sufridos por los residentes del Centro Social Okupado Autogestionado Casas Viejas durante un desalojo en 2007, obteniendo su absolución. “Parecía que Estrasburgo estaba vetado a abogados de Sevilla y que solo podían acudir los de Madrid o Barcelona”, cuenta. A través de ese colectivo de juristas, De los Santos recuerda cómo consiguieron sanidad pública para los abogados, impugnaron ordenanzas cívicas en toda Andalucía e hicieron “de contrapoder a los elementos más conservadores de la abogacía”.\nEsa conciencia social es indisoluble de su andalucismo, porque De los Santos no concibe una sin el otro. El futuro diputado es un autodidacta que empezó a descubrir la historia andaluza en 2º de BUP, que luego complementó con lecturas que él iba consiguiendo en el Mercadillo del Jueves, en la calle Feria o en el de La Alameda, y que enriquecía con las conversaciones durante los veranos en Chiclana con sus amigos de Jerez. “Había un Partido Andalucista que giraba mucho a la derecha y había mucho más andalucista fuera del PA, aunque la gente no comprendía que se pudiera ser de izquierdas y andalucista, pero yo siempre",
+    "intentos": 1
+  },
+  {
+    "id": "5f41c40bc5191c46",
+    "title": "Madrid eleva por primera vez el gasto en conciertos educativos con centros privados por encima de los 1.500 millones",
+    "source": "EL PAÍS: el periódico global",
+    "sourceUrl": "https://elpais.com/espana/madrid/2026-12-09/el-gobierno-de-ayuso-dispara-por-primera-vez-en-madrid-el-gasto-en-educacion-privada-concertada-por-encima-de-los-1500-millones-de-euros.html",
+    "publishedAt": "2026-12-09T04:30:01+00:00",
+    "category": "Mundo",
+    "imageUrl": "https://imagenes.elpais.com/resizer/v2/U3ERTH7D6VDUVOI5DGUCFKTZAI.jpg?auth=5bdcca22986a98d346d97a2404667f22ec81cef573d2b2537d12803b85277370",
+    "rawText": "En medio de la huelga en la educación pública, los presupuestos de Ayuso para 2027 marcan récord en esta partida y siguen la estela de la financiación sanitaria, que rompió la barrera de los 1.200 millones en 2024",
+    "intentos": 0
+  },
+  {
+    "id": "22d2d91abce7215f",
+    "title": "Deadly shooting outside Ohio elementary school",
+    "source": "NBC News Top Stories",
+    "sourceUrl": "https://www.nbcnews.com/nightly-news/video/deadly-shooting-outside-ohio-elementary-school-274916933658",
+    "publishedAt": "2026-12-09T01:40:18+00:00",
+    "category": "Mundo",
+    "imageUrl": "https://prodamdnewsencoding.akamaized.net/NBC_News_Digital/nn_jki_deadly_shooting_261208/1/abs/index.m3u8",
+    "rawText": "National high school cross-country race ends in photo finish\n- 01:31\nPolice using drones to catch porch pirates\n- 01:39\nChinese CEO charged with smuggling Nvidia chips\n- 02:18\nLawmakers scramble to avoid federal government shutdown\n- 01:02\nFormer college wrestler takes stand in his own defense\n- 01:29\nRep. Alexandria Ocasio-Cortez announces 2028 Senate run\n- 01:39\nNASA releases new images of the universe\n- 01:30\nCrocodile attack survivor speaks out\n- 01:26\nTornadoes tear across the South\n- 02:30\nSupermodel Cindy Crawford’s heartbreaking tribute to her son\n- 01:25\nNew details on pilot of downed U.S. F-16 fighter jet\n- 01:54\nNVIDIA stock slide worsens even as Vice President Vance supports Huang\n- 01:41\nGood News: Chicago ‘Christmas Ship’ tradition delivers holiday cheer\n- 01:42\nTornado outbreak causes widespread devastation\n- 02:10\nSen. Chuck Schumer says he will not seek re-election in 2028\n- 02:08\nCDC issues urgent new measles alert ahead of holidays\n- 01:38\n6-year-old boy survives after urgent search in Arizona\n- 01:10\nNvidia CEO Jensen Huang prepares for more congressional scrutiny\n- 02:09\nNightly News\nDeadly shooting outside Ohio elementary school\n01:16\n- Copied\nTwo young people were fatally shot near a Columbus, Ohio elementary school Tuesday afternoon. Investigators say the two had started fighting when a third person, an adult, allegedly opened fire. NBC News’ Jesse Kirsch reports.Dec. 9, 2026",
+    "intentos": 0
+  },
+  {
+    "id": "633d8d1028f8a589",
+    "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+    "source": "NYT > Business",
+    "sourceUrl": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+    "publishedAt": "2026-12-08T22:41:31+00:00",
+    "category": "Economía",
+    "imageUrl": "https://static01.nyt.com/images/2026/12/08/multimedia/dc-justice-fkwm/dc-justice-fkwm-mediumSquareAt3X.jpg",
+    "rawText": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
+    "intentos": 1
+  },
+  {
+    "id": "1dc53d8f4f4cec01",
+    "title": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
+    "source": "BBC Mundo",
+    "sourceUrl": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-08T21:10:21+00:00",
+    "category": "Mundo",
+    "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/512c/live/e65db8a0-f349-11f1-85b3-b3e77eab7443.jpg",
+    "rawText": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945\n  - Autor, Atahualpa Amerise\n  - Título del autor, BBC News Mundo\n- Fecha de publicación\n- Tiempo de lectura: 7 min\n\"Nadie tiene por qué tener miedo. Todo lo contrario\".\nEste fue el mensaje que Ulrich Siegmund dio a la BBC antes de la votación que este martes lo convirtió en el primer político de extrema derecha en gobernar un estado alemán desde la derrota de los nazis en la II Guerra Mundial.\nSiegmund kle dijo a la BBC que veía un país dividido y que, como jefe del gobierno regional, quería \"intentar superar esta división\".\nTras la votación insistió en que los miembros de su partido son demócratas y ofreció dialogar con sus adversarios.\nMientras cientos de personas protestaban en las calles de Magdeburgo, la capital de Sajonia-Anhalt, los diputados de este estado del este de Alemania decidían si ponían al frente del gobierno regional al candidato de Alternativa para Alemania (AfD).\nSu partido había ganado las elecciones de septiembre con casi el 44% de los votos, pero se había quedado a tres escaños de la mayoría absoluta.\nSiegmund, de 36 años, la alcanzó en una segunda votación con el apoyo de 44 diputados, cinco más de los que tiene su formación. Como el voto fue secreto, se desconoce de quiénes recibió los votos adicionales.\nMenos de tres años antes, ese mismo Parlamento regional lo había destituido como presidente de la comisión de Asuntos Sociales tras conocerse que había asistido a una reunión de figuras de la extrema derecha cerca de Potsdam.\nNacido en Havelberg (a unos 100 km al oeste de Berlín) poco después de la reunificación alemana, este hijo de dos ingenieros militó en la centroderecha y vendió fragancias para comercios antes de convertirse en uno de los políticos locales más populares en TikTok.\nAnalizamos quién es Ulrich Siegmund y cómo consiguió que la AfD llegara por primera vez al poder en uno de los 16 estados de Alemania.\nEl emprendedor que quería perfumar el metro de Berlín\nSiegmund nació en Havelberg —un pueblo de unos 6.000 habitantes— el 25 de octubre de 1990, apenas 22 días después de la reunificación.\nDe su infancia en el municipio cercano de Tangermünde junto al río Elba recuerda que podía salir a jugar a la calle incluso de noche.\nRecuperar para toda Alemania la seguridad de aquellos tiempos se convirtió en uno de sus mensajes de la campaña que lo llevó a ganar las elecciones de Sajonia-Anhalt.\nFin de Anuncio app\nSiegmund se formó en comercio mayorista en una distribuidora de material eléctrico y trabajó como vendedor antes de incorporarse a una clínica oftalmológica de Berlín.\nSegún contó a la radiotelevisión pública alemana MDR, el propio director le ofreció empleo cuando acudió a operarse la vista con láser.\nAllí gestionaba cuentas de clientes mientras estudiaba a distancia administración de empresas y psicología empresarial.\nEn 2014, con 23 años, fundó con un socio una empresa de fragancias ambientales y trató de captar como cliente al metro de Berlín.\nSu propuesta era perfumar las estaciones con un aroma relajante que, a su juicio, ayudaría a reducir las agresiones y el vandalismo, pero la empresa de transporte no lo creyó útil.\nTambién en 2014 dejó la Unión Demócrata Cristiana (CDU, centro derecha), en la que militaba desde 2008, y se afilió a la AfD.\nSegún explicó más adelante, discrepaba de los rescates financieros a Grecia y ya había votado por su nuevo partido en las elecciones europeas cuando todavía pertenecía al anterior.\nDiputado regional y figura de TikTok\nApenas dos años después de afiliarse a la AfD, cuando tenía 25 años, consiguió un escaño en el Parlamento de Sajonia-Anhalt.\nYa era diputado cuando conoció a Julia, con quien se casó en 2019 y tiene una hija en común. Ella también tiene una hija de una relación anterior.\nSiegmund se especializó en asuntos de salud y era el portavoz de su partido en esa materia cuando estalló la pandemia de covid-19.\nEn 2021 abrió una cuenta en T",
+    "intentos": 0
+  },
+  {
     "id": "f5097e909457a096",
     "title": "Klitschko predicts victory for 'powerhouse' Joshua",
     "source": "BBC Sport",
@@ -8,73 +85,7 @@
     "category": "Deportes",
     "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f420/live/8000b380-f332-11f1-99a1-253766e7ad8b.jpg",
     "rawText": "Klitschko predicts victory for 'powerhouse' Joshua\n- Published\nWladimir Klitschko has backed Anthony Joshua to beat Tyson Fury in the pair's long-awaited fight in Cardiff.\nThe two former world heavyweight champions will headline Friday's card at Cardiff's Principality Stadium in a fight more than a decade in the making.\nThey are expected to walk to the ring no earlier than 01:00 GMT on Saturday to accommodate American television audiences.\nFormer heavyweight champion Klitschko, 50, fought and lost to both Brits towards the end of his career - to Fury in 2015 and Joshua in 2017.\nThe Ukrainian also joked about having to return to the ring if his prediction is proved wrong.\n\"Having shared the ring with both... I'm leaning towards Anthony Joshua,\" Klitschko said.\n\"He is a powerhouse, he's disciplined and relentless. But as we know, heavyweight boxing is unpredictable.\n\"Tyson, don't make me come back if you come out on top.\"\nFury's win over Klitschko in Dusseldorf, Germany, saw him become the unified heavyweight champion before Joshua's triumph at Wembley two years later saw him take the title.\nDuring media commitments on Tuesday, Fury described beating Klitschko as his \"Everest\" and downplayed his bout with Joshua in comparison, saying: \"this is my Kilimanjaro\".\nThe vacant WBA 'super' heavyweight title will be on the line in Cardiff, offering both men the chance to become a three-time world champion, although they are widely considered to be past their peak.\nThe bout is being streamed on Netflix.\n- Fury wary of flu but predicts 'early night' against Joshua \n  - Published7 hours ago\n- 'Fury's biggest fight was overcoming his demons' - Warren \n  - Published10 hours ago\nRelated topics\n  - Published29 November\n  - Published28 April 2024\nMore boxing from the BBC\n  - Published28 August",
-    "intentos": 1
-  },
-  {
-    "id": "d49bf06a9b56049a",
-    "title": "Scores of Arkansas Lawyers With Altered Bar Results Will Lose Licenses",
-    "source": "NYT > Top Stories",
-    "sourceUrl": "https://www.nytimes.com/2026/12/07/us/arkansas-lawyers-bar-exam-scores-tampering-licenses.html",
-    "publishedAt": "2026-12-07T20:07:47+00:00",
-    "category": "Mundo",
-    "imageUrl": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
-    "rawText": "A state court employee was accused of adjusting results on the bar exam. Now, the state’s Supreme Court plans to suspend the licenses of lawyers across the state, including the son of one of its members.",
     "intentos": 2
-  },
-  {
-    "id": "0969bc6ec43d500b",
-    "title": "La derechización ideológica: así es el viraje silencioso que ha impulsado al PP y a Vox",
-    "source": "EL PAÍS: el periódico global",
-    "sourceUrl": "https://elpais.com/espana/elecciones-generales/2026-12-07/la-derechizacion-ideologica-asi-es-el-viraje-silencioso-que-ha-impulsado-al-pp-y-a-vox.html",
-    "publishedAt": "2026-12-07T04:30:01+00:00",
-    "category": "Mundo",
-    "imageUrl": "https://imagenes.elpais.com/resizer/v2/UTX2Z7QJ65A5JOIE7FGPBDTTGA.jpg?auth=84a80d8226333e84e50e73635c54cd486dabf15a5ba4551f6b355505488a72f2",
-    "rawText": "Las encuestas muestran un avance de las opiniones derechistas en asuntos clave del debate político. “Los cambios culturales son lentos y no lo abarcan todo, pero es evidente que ha habido un desplazamiento”, resume el sociólogo Paco Camas",
-    "intentos": 2
-  },
-  {
-    "id": "afe1a4603ab8512c",
-    "title": "Cara Delevingne: “Nunca me he arrepentido de haber consumido drogas. He aprendido a partir de los errores”",
-    "source": "EL PAÍS: el periódico global",
-    "sourceUrl": "https://elpais.com/smoda/famosos/2026-12-07/cara-delevingne-nunca-me-he-arrepentido-de-haber-consumido-drogas-he-aprendido-a-partir-de-los-errores.html",
-    "publishedAt": "2026-12-07T04:30:00+00:00",
-    "category": "Mundo",
-    "imageUrl": "https://imagenes.elpais.com/resizer/v2/RIRSKI6EHBEUDLCCUUYR3RF24E.jpg?auth=fcc4f156bc03049766a6891ea2fd8e0a21db8cc75525041324b5c5a3d71b9cf6",
-    "rawText": "Modelo, actriz, cantante, la británica vive su mejor momento: sobria y centrada en su música, estrena una de las películas del año, ‘Club Kid’. Habla de la vida sin drogas, pero con fiesta, y de su activismo LGTBIQ+",
-    "intentos": 2
-  },
-  {
-    "id": "1280a6591c246337",
-    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-    "source": "TechCrunch",
-    "sourceUrl": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-    "publishedAt": "2026-12-06T21:03:40+00:00",
-    "category": "Tecnología",
-    "imageUrl": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80",
-    "rawText": "It was probably inevitable that this weekend’s episode of Saturday Night Live would open with a sketch about Nvidia CEO Jensen Huang’s hearing with the U.S. Senate.\nSNL has been paying closer attention to tech executives this season, featuring impressions of Dario Amodei, Elon Musk, and even squeezing all the biggest names into a single sketch.\nThe show’s version of the Huang hearing is a little less biting — in fact, it’s kind of a mess, maybe because the real hearing was already so over-the-top. But if nothing else, it’s an excuse for SNL to welcome some popular former cast members back into the fold.\nFirst, we have Bowen Yang returning as Huang, who in his opening statement declares, “Throughout my entire testimony today I will be making two points very clear: One, I am the only person who can run my company. And two, I have no idea how that company works.”\nYang soon cedes the spotlight to Senator Elizabeth Warren — who’s dramatically revealed to be played by Kate McKinnon.\n“Yeah, I’m back, kiddos,” she says. “I’ve been waiting a long time for this one. This [is] my GTA VI.”",
-    "intentos": 2
-  },
-  {
-    "id": "84687ab76dad1641",
-    "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
-    "source": "NYT > Business",
-    "sourceUrl": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
-    "publishedAt": "2026-12-06T03:29:05+00:00",
-    "category": "Economía",
-    "imageUrl": "https://static01.nyt.com/images/2026/12/05/multimedia/05biz-medadv-caps--01-mcjk/05biz-medadv-caps--01-mcjk-mediumSquareAt3X.jpg",
-    "rawText": "People have been racing to find insurance coverage against Monday’s enrollment deadline. Some have had to search for alternate plans because their initial choices were rejected under limits on membership.",
-    "intentos": 2
-  },
-  {
-    "id": "eebcde7967f56705",
-    "title": "U.S. military executes Fort Hood gunman Nidal Hasan",
-    "source": "NBC News Top Stories",
-    "sourceUrl": "https://www.nbcnews.com/nightly-news/video/u-s-military-executes-fort-hood-gunman-nidal-hasan-274727493539",
-    "publishedAt": "2026-12-06T00:46:44+00:00",
-    "category": "Mundo",
-    "imageUrl": "https://prodamdnewsencoding.akamaized.net/NBC_News_Digital/nn_cln_cku_fort_hood/1/abs/index.m3u8",
-    "rawText": "Key Venezuela opposition leader returns from exile\n- 01:01\nNew revelations from Jensen Huang’s closed-door testimony\n- 01:28\nToymakers target more adults with toys this holiday season\n- 02:09\nGood News: Baltimore Polar Explorers embark on Antarctica journey\n- 01:30\nLuigi Mangione’s legal team requests 25-year sentence\n- 01:43\nAmerican pilot downed in Middle East investigated as friendly fire\n- 01:39\nMilitary firing squad executes Fort Hood shooter\n- 02:25\nPilot’s daring Cuba flyover\n- 01:58\nViolent law enforcement standoffs in Texas\n- 01:48\nMultiple reported tornadoes strike in the South\n- 01:13\nNVIDIA investigating former senior level executive\n- 01:50\nU.S. pilot rescued by drone boat\n- 00:57\nFiring squad execution of Ft. Hood mass shooter set for Saturday\n- 01:45\nDeadly blast at Russian nuclear facility\n- 01:12\nViolent crocodile attack\n- 01:17\nNew earthquake strikes off L.A. coast\n- 00:55\nFamily pulls together to buy back beloved home\n- 01:33\nTrump issues dozens of new pardons and commutations\n- 00:54\nNeighbor’s deadly attack in New Jersey\n- 01:29\nNightly News\nU.S. military executes Fort Hood gunman Nidal Hasan\n02:26\n- Copied\nThe U.S. military executed Fort Hood gunman Nidal Hasan by firing squad, the first U.S. military execution in 65 years. NBC News’ Courtney Kube reports from Texas.Dec. 6, 2026",
-    "intentos": 1
   },
   {
     "id": "ed2d73e737ccc10e",
