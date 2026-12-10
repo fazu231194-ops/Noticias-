@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://noticiasnoticiasglobales.pages.dev/</loc><lastmod>2026-12-09T11:18:57+00:00</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://noticiasnoticiasglobales.pages.dev/</loc><lastmod>2026-12-10T02:51:16+00:00</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://noticiasnoticiasglobales.pages.dev/noticia/7ff49642d5725f59</loc><lastmod>2026-12-10T02:51:16+00:00</lastmod></url>
+  <url><loc>https://noticiasnoticiasglobales.pages.dev/noticia/e3b53d46ccf536da</loc><lastmod>2026-12-10T02:51:00+00:00</lastmod></url>
+  <url><loc>https://noticiasnoticiasglobales.pages.dev/noticia/b7c069af0cd65c72</loc><lastmod>2026-12-10T02:46:06+00:00</lastmod></url>
+  <url><loc>https://noticiasnoticiasglobales.pages.dev/noticia/b108ebcd937664df</loc><lastmod>2026-12-10T02:38:11+00:00</lastmod></url>
+  <url><loc>https://noticiasnoticiasglobales.pages.dev/noticia/5166d2b2cb8b32a9</loc><lastmod>2026-12-10T02:24:16+00:00</lastmod></url>
   <url><loc>https://noticiasnoticiasglobales.pages.dev/noticia/8dc2013efb6ed850</loc><lastmod>2026-12-09T11:18:57+00:00</lastmod></url>
   <url><loc>https://noticiasnoticiasglobales.pages.dev/noticia/0504a085c08ff566</loc><lastmod>2026-12-09T11:18:16+00:00</lastmod></url>
   <url><loc>https://noticiasnoticiasglobales.pages.dev/noticia/f343801c341c9126</loc><lastmod>2026-12-09T11:06:13+00:00</lastmod></url>
@@ -100,7 +105,4 @@
   <url><loc>https://noticiasnoticiasglobales.pages.dev/noticia/ab963c18cf2deea7</loc><lastmod>2026-12-03T05:00:00+00:00</lastmod></url>
   <url><loc>https://noticiasnoticiasglobales.pages.dev/noticia/e8f8a013f9fa825b</loc><lastmod>2026-12-03T04:53:38+00:00</lastmod></url>
   <url><loc>https://noticiasnoticiasglobales.pages.dev/noticia/eb0cc1ab169150ee</loc><lastmod>2026-12-03T04:15:47+00:00</lastmod></url>
-  <url><loc>https://noticiasnoticiasglobales.pages.dev/noticia/ff1e0ae186299647</loc><lastmod>2026-12-03T02:11:40+00:00</lastmod></url>
-  <url><loc>https://noticiasnoticiasglobales.pages.dev/noticia/c3f4a4d6dd26adeb</loc><lastmod>2026-12-03T02:10:36+00:00</lastmod></url>
-  <url><loc>https://noticiasnoticiasglobales.pages.dev/noticia/3e4109da34336d7f</loc><lastmod>2026-12-02T18:24:02+00:00</lastmod></url>
 </urlset>
